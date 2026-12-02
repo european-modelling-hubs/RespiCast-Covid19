@@ -49,6 +49,12 @@
             "changes": [
                 "model-output/QMUL-ensemble/2026-12-02-QMUL-ensemble.csv"
             ]
+        },
+        {
+            "model": "ARIMA",
+            "changes": [
+                "model-output/QMUL-ARIMA/2026-12-02-QMUL-ARIMA.csv"
+            ]
         }
     ],
     "ECDC": [
