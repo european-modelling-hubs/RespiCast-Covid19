@@ -10,6 +10,6 @@ model_contributors:
     affiliation: Queen Mary University of London
     email: douhan.wang@qmul.ac.uk
 team_model_designation: primary
-methods: The ensemble combines forecasts from Augmented TabPFN_ts, Chronos-2, Moirai 2.0, Granite TTM R3, TimeGPT, and TimesFM. For each of the four forecast weeks, each ensemble quantile is the arithmetic mean of the corresponding quantiles from the six models.
+methods: Equal-weight mean of matching quantiles from Augmented TabPFN_ts, Chronos-2, Moirai 2.0, Granite TTM R3, TimeGPT, and TimesFM 3.0.
 license: CC-BY-4.0
 data_inputs: ECDC ERVISS
