@@ -13,6 +13,42 @@
             "changes": [
                 "model-output/QMUL-TabPFNTS/2026-12-02-QMUL-TabPFNTS.csv"
             ]
+        },
+        {
+            "model": "Chronos2",
+            "changes": [
+                "model-output/QMUL-Chronos2/2026-12-02-QMUL-Chronos2.csv"
+            ]
+        },
+        {
+            "model": "GraniteTTMR3",
+            "changes": [
+                "model-output/QMUL-GraniteTTMR3/2026-12-02-QMUL-GraniteTTMR3.csv"
+            ]
+        },
+        {
+            "model": "Moirai2",
+            "changes": [
+                "model-output/QMUL-Moirai2/2026-12-02-QMUL-Moirai2.csv"
+            ]
+        },
+        {
+            "model": "TimeGPT",
+            "changes": [
+                "model-output/QMUL-TimeGPT/2026-12-02-QMUL-TimeGPT.csv"
+            ]
+        },
+        {
+            "model": "TimesFM3",
+            "changes": [
+                "model-output/QMUL-TimesFM3/2026-12-02-QMUL-TimesFM3.csv"
+            ]
+        },
+        {
+            "model": "ensemble",
+            "changes": [
+                "model-output/QMUL-ensemble/2026-12-02-QMUL-ensemble.csv"
+            ]
         }
     ],
     "ECDC": [
