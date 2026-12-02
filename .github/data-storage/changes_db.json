@@ -3,7 +3,7 @@
         {
             "model": "EpiEKF",
             "changes": [
-                "model-output/ItaLuxColab-EpiEKF/2026-11-25-ItaLuxColab-EpiEKF.csv"
+                "model-output/ItaLuxColab-EpiEKF/2026-12-02-ItaLuxColab-EpiEKF.csv"
             ]
         }
     ],
@@ -11,7 +11,43 @@
         {
             "model": "TabPFNTS",
             "changes": [
-                "model-output/QMUL-TabPFNTS/2026-11-25-QMUL-TabPFNTS.csv"
+                "model-output/QMUL-TabPFNTS/2026-12-02-QMUL-TabPFNTS.csv"
+            ]
+        },
+        {
+            "model": "Chronos2",
+            "changes": [
+                "model-output/QMUL-Chronos2/2026-12-02-QMUL-Chronos2.csv"
+            ]
+        },
+        {
+            "model": "GraniteTTMR3",
+            "changes": [
+                "model-output/QMUL-GraniteTTMR3/2026-12-02-QMUL-GraniteTTMR3.csv"
+            ]
+        },
+        {
+            "model": "Moirai2",
+            "changes": [
+                "model-output/QMUL-Moirai2/2026-12-02-QMUL-Moirai2.csv"
+            ]
+        },
+        {
+            "model": "TimeGPT",
+            "changes": [
+                "model-output/QMUL-TimeGPT/2026-12-02-QMUL-TimeGPT.csv"
+            ]
+        },
+        {
+            "model": "TimesFM3",
+            "changes": [
+                "model-output/QMUL-TimesFM3/2026-12-02-QMUL-TimesFM3.csv"
+            ]
+        },
+        {
+            "model": "ensemble",
+            "changes": [
+                "model-output/QMUL-ensemble/2026-12-02-QMUL-ensemble.csv"
             ]
         }
     ],
@@ -19,21 +55,21 @@
         {
             "model": "SARIMA2",
             "changes": [
-                "model-output/ECDC-SARIMA2/2026-11-25-ECDC-SARIMA2.csv"
+                "model-output/ECDC-SARIMA2/2026-12-02-ECDC-SARIMA2.csv"
             ]
         },
         {
             "model": "soca_simplex",
             "changes": [
-                "model-output/ECDC-soca_simplex/2026-11-25-ECDC-soca_simplex.csv"
+                "model-output/ECDC-soca_simplex/2026-12-02-ECDC-soca_simplex.csv"
             ]
         }
     ],
-    "safinea": [
+    "ISI": [
         {
-            "model": "PRFM",
+            "model": "TriFM",
             "changes": [
-                "model-output/safinea-PRFM/2026-11-25-safinea-PRFM.csv"
+                "model-output/ISI-TriFM/2026-12-02-ISI-TriFM.csv"
             ]
         }
     ]
