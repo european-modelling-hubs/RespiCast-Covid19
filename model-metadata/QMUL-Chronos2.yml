@@ -1,0 +1,15 @@
+team_name: Queen Mary University of London
+model_name: Chronos-2
+team_abbr: QMUL
+model_abbr: Chronos2
+model_contributors:
+  - name: Nicola Perra
+    affiliation: Queen Mary University of London
+    email: n.perra@qmul.ac.uk
+  - name: Douhan Wang
+    affiliation: Queen Mary University of London
+    email: douhan.wang@qmul.ac.uk
+team_model_designation: primary
+methods: A pretrained foundation model for probabilistic time-series forecasting
+license: CC-BY-4.0
+data_inputs: ECDC ERVISS
