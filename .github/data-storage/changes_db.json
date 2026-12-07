@@ -1,1 +1,10 @@
-{}
+{
+    "QMUL": [
+        {
+            "model": "Chronos2",
+            "changes": [
+                "model-output/QMUL-Chronos2/2026-12-09-QMUL-Chronos2.csv"
+            ]
+        }
+    ]
+}
