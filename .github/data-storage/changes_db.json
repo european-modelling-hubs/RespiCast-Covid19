@@ -42,5 +42,19 @@
                 "model-output/QMUL-ensemble/2026-12-09-QMUL-ensemble.csv"
             ]
         }
+    ],
+    "ECDC": [
+        {
+            "model": "SARIMA2",
+            "changes": [
+                "model-output/ECDC-SARIMA2/2026-12-09-ECDC-SARIMA2.csv"
+            ]
+        },
+        {
+            "model": "soca_simplex",
+            "changes": [
+                "model-output/ECDC-soca_simplex/2026-12-09-ECDC-soca_simplex.csv"
+            ]
+        }
     ]
 }
