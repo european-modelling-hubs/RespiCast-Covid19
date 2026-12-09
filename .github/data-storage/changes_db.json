@@ -70,5 +70,13 @@
                 "model-output/safinea-PRFM/2026-12-09-safinea-PRFM.csv"
             ]
         }
+    ],
+    "ISI": [
+        {
+            "model": "TriFM",
+            "changes": [
+                "model-output/ISI-TriFM/2026-12-09-ISI-TriFM.csv"
+            ]
+        }
     ]
 }
