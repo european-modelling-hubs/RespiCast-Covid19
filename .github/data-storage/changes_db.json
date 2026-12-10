@@ -71,6 +71,14 @@
             ]
         }
     ],
+    "ItaLuxColab": [
+        {
+            "model": "EpiEKF",
+            "changes": [
+                "model-output/ItaLuxColab-EpiEKF/2026-12-09-ItaLuxColab-EpiEKF.csv"
+            ]
+        }
+    ],
     "ISI": [
         {
             "model": "TriFM",
