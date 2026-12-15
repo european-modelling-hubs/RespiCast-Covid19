@@ -70,5 +70,13 @@
                 "model-output/QMUL-ensemble/2026-12-16-QMUL-ensemble.csv"
             ]
         }
+    ],
+    "ISI": [
+        {
+            "model": "TriFM",
+            "changes": [
+                "model-output/ISI-TriFM/2026-12-16-ISI-TriFM.csv"
+            ]
+        }
     ]
 }
