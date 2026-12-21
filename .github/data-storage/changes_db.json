@@ -49,6 +49,12 @@
             "changes": [
                 "model-output/QMUL-ensemble/2026-12-23-QMUL-ensemble.csv"
             ]
+        },
+        {
+            "model": "ARIMA",
+            "changes": [
+                "model-output/QMUL-ARIMA/2026-12-23-QMUL-ARIMA.csv"
+            ]
         }
     ]
 }
