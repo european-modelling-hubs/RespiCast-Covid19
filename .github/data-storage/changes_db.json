@@ -3,7 +3,51 @@
         {
             "model": "EpiEKF",
             "changes": [
-                "model-output/ItaLuxColab-EpiEKF/2026-12-16-ItaLuxColab-EpiEKF.csv"
+                "model-output/ItaLuxColab-EpiEKF/2026-12-23-ItaLuxColab-EpiEKF.csv"
+            ]
+        }
+    ],
+    "QMUL": [
+        {
+            "model": "Chronos2",
+            "changes": [
+                "model-output/QMUL-Chronos2/2026-12-23-QMUL-Chronos2.csv"
+            ]
+        },
+        {
+            "model": "GraniteTTMR3",
+            "changes": [
+                "model-output/QMUL-GraniteTTMR3/2026-12-23-QMUL-GraniteTTMR3.csv"
+            ]
+        },
+        {
+            "model": "Moirai2",
+            "changes": [
+                "model-output/QMUL-Moirai2/2026-12-23-QMUL-Moirai2.csv"
+            ]
+        },
+        {
+            "model": "TabPFNTS",
+            "changes": [
+                "model-output/QMUL-TabPFNTS/2026-12-23-QMUL-TabPFNTS.csv"
+            ]
+        },
+        {
+            "model": "TimeGPT",
+            "changes": [
+                "model-output/QMUL-TimeGPT/2026-12-23-QMUL-TimeGPT.csv"
+            ]
+        },
+        {
+            "model": "TimesFM3",
+            "changes": [
+                "model-output/QMUL-TimesFM3/2026-12-23-QMUL-TimesFM3.csv"
+            ]
+        },
+        {
+            "model": "ensemble",
+            "changes": [
+                "model-output/QMUL-ensemble/2026-12-23-QMUL-ensemble.csv"
             ]
         }
     ]
