@@ -90,7 +90,10 @@ jobs:
           
       - uses: r-lib/actions/setup-r-dependencies@v2
         with:
-          packages: Infectious-Disease-Modeling-Hubs/hubValidations, any::sessioninfo
+          packages: |
+            url::https://cran.r-project.org/src/contrib/Archive/zoltr/zoltr_1.0.2.tar.gz,
+            Infectious-Disease-Modeling-Hubs/hubValidations, 
+            any::sessioninfo
       
       - name: Run validations
         env:
