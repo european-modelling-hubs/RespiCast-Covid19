@@ -1,8 +1,9 @@
 {
     "hospital admissions": {
         "changes": [
+            "target-data/ERVISS/snapshots/2026-12-18-hospital_admissions.csv",
             "target-data/ERVISS/snapshots/2026-12-11-hospital_admissions.csv",
-            "target-data/ERVISS/snapshots/2026-12-18-hospital_admissions.csv"
+            "target-data/ERVISS/snapshots/2026-12-25-hospital_admissions.csv"
         ]
     }
 }
